@@ -1,3 +1,5 @@
+
+
 # App Screenshot Generator
 
 Auto generate app screenshot for App Store & Google Play.
@@ -26,7 +28,7 @@ This project consists of 3 parts:
 > Checkout the sample folder in `public/images/Sample`.
 
 1. Capture screenshots of your app, and copy them to `public/images/`
-2. Setup titles in `config.json`
+2. Setup titles in `public/images/YOUR_APP_NAME/config.json`
 3. Install dependencies by `npm install`
 4. Run the web service by `node app.js`
 5. Generate beautiful screenshots by `sh build.sh YOUR_APP_NAME`
